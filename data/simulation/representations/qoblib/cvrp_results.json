@@ -1,0 +1,1982 @@
+[
+ {
+  "name": "XSH-n20-k4-01",
+  "opt": 646,
+  "cap": 231,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 2.476780185758514,
+   "best_gap": 1.7027863777089782
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 7.739938080495356,
+   "best_gap": 1.7027863777089782
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 2.0123839009287927,
+   "best_gap": 0.30959752321981426
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 3.2507739938080493,
+   "best_gap": 0.30959752321981426
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 3.7925696594427247,
+   "best_gap": 1.238390092879257
+  }
+ },
+ {
+  "name": "XSH-n20-k4-02",
+  "opt": 650,
+  "cap": 194,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.2,
+   "hit": 0.0,
+   "gap_med": 6.153846153846153,
+   "best_gap": 3.8461538461538463
+  },
+  "perm_pen_lam300": {
+   "feas": 0.7,
+   "hit": 0.0,
+   "gap_med": 6.846153846153847,
+   "best_gap": 1.3846153846153846
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 5.538461538461538,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 5.384615384615385,
+   "best_gap": 4.0
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 5.6923076923076925,
+   "best_gap": 0.3076923076923077
+  }
+ },
+ {
+  "name": "XSH-n20-k4-03",
+  "opt": 508,
+  "cap": 281,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 4.625984251968504,
+   "best_gap": 0.3937007874015748
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.0,
+   "gap_med": 2.952755905511811,
+   "best_gap": 0.5905511811023622
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.1,
+   "gap_med": 1.7716535433070866,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 4.330708661417323,
+   "best_gap": 0.3937007874015748
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.1,
+   "gap_med": 4.822834645669292,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-04",
+  "opt": 776,
+  "cap": 299,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 13.015463917525773,
+   "best_gap": 9.407216494845361
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 9.407216494845361,
+   "best_gap": 1.4175257731958764
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 3.865979381443299,
+   "best_gap": 0.7731958762886598
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 5.412371134020619
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.05,
+   "gap_med": 4.896907216494846,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-05",
+  "opt": 702,
+  "cap": 270,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 10.683760683760683,
+   "best_gap": 7.122507122507122
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 6.98005698005698,
+   "best_gap": 1.9943019943019944
+  },
+  "decod_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 4.5584045584045585,
+   "best_gap": 1.8518518518518519
+  },
+  "decod_lam300": {
+   "feas": 0.7,
+   "hit": 0.0,
+   "gap_med": 5.413105413105413,
+   "best_gap": 2.1367521367521367
+  }
+ },
+ {
+  "name": "XSH-n20-k4-06",
+  "opt": 690,
+  "cap": 210,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 15.072463768115941,
+   "best_gap": 1.5942028985507246
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 3.3333333333333335,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 4.057971014492754
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 5.217391304347826,
+   "best_gap": 1.5942028985507246
+  }
+ },
+ {
+  "name": "XSH-n20-k4-07",
+  "opt": 730,
+  "cap": 221,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 0.958904109589041
+  },
+  "perm_pen_lam300": {
+   "feas": 0.3,
+   "hit": 0.1,
+   "gap_med": 17.123287671232877,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.2,
+   "gap_med": 0.958904109589041,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.25,
+   "gap_med": 0.7534246575342465,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-08",
+  "opt": 718,
+  "cap": 180,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 12.395543175487465
+  },
+  "perm_pen_lam300": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 7.66016713091922,
+   "best_gap": 7.103064066852368
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.5,
+   "hit": 0.0,
+   "gap_med": 3.83008356545961,
+   "best_gap": 1.8105849582172702
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 18.384401114206128
+  },
+  "decod_lam300": {
+   "feas": 0.7,
+   "hit": 0.05,
+   "gap_med": 5.501392757660167,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-09",
+  "opt": 707,
+  "cap": 180,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.05,
+   "gap_med": 7.072135785007072,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.75,
+   "hit": 0.15,
+   "gap_med": 5.9405940594059405,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "decod_lam300": {
+   "feas": 0.75,
+   "hit": 0.0,
+   "gap_med": 6.506364922206506,
+   "best_gap": 0.5657708628005658
+  }
+ },
+ {
+  "name": "XSH-n20-k4-10",
+  "opt": 737,
+  "cap": 239,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 6.648575305291724,
+   "best_gap": 0.13568521031207598
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.05,
+   "gap_med": 1.0854816824966078,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 5.156037991858887
+  },
+  "decod_lam300": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 4.884667571234735,
+   "best_gap": 0.13568521031207598
+  }
+ },
+ {
+  "name": "XSH-n20-k4-11",
+  "opt": 914,
+  "cap": 251,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.05,
+   "gap_med": 1.312910284463895,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 3.3916849015317285,
+   "best_gap": 1.5317286652078774
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.2,
+   "gap_med": 1.422319474835886,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 3.8293216630196936,
+   "best_gap": 2.62582056892779
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 1.9693654266958425,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-12",
+  "opt": 709,
+  "cap": 249,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 20.59238363892807,
+   "best_gap": 20.59238363892807
+  },
+  "perm_pen_lam300": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 21.861777150916787,
+   "best_gap": 7.475317348377997
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.6,
+   "hit": 0.0,
+   "gap_med": 14.527503526093088,
+   "best_gap": 7.3342736248236955
+  },
+  "decod_lam30": {
+   "feas": 0.25,
+   "hit": 0.05,
+   "gap_med": 7.3342736248236955,
+   "best_gap": 0.0
+  },
+  "decod_lam300": {
+   "feas": 0.7,
+   "hit": 0.1,
+   "gap_med": 13.540197461212976,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-13",
+  "opt": 628,
+  "cap": 194,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 8.359872611464969,
+   "best_gap": 7.32484076433121
+  },
+  "perm_pen_lam300": {
+   "feas": 0.55,
+   "hit": 0.0,
+   "gap_med": 11.146496815286625,
+   "best_gap": 4.2993630573248405
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 6.449044585987261,
+   "best_gap": 0.3184713375796178
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 1.2738853503184713,
+   "best_gap": 1.2738853503184713
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.05,
+   "gap_med": 6.289808917197452,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-14",
+  "opt": 696,
+  "cap": 267,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 11.637931034482758,
+   "best_gap": 3.8793103448275863
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.6,
+   "hit": 0.05,
+   "gap_med": 3.0172413793103448,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 1.867816091954023
+  },
+  "decod_lam300": {
+   "feas": 0.7,
+   "hit": 0.05,
+   "gap_med": 6.896551724137931,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-15",
+  "opt": 780,
+  "cap": 257,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.55,
+   "hit": 0.0,
+   "gap_med": 4.487179487179487,
+   "best_gap": 2.6923076923076925
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 3.076923076923077,
+   "best_gap": 0.2564102564102564
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 1.1538461538461537,
+   "best_gap": 0.2564102564102564
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 4.102564102564102,
+   "best_gap": 0.2564102564102564
+  }
+ },
+ {
+  "name": "XSH-n20-k4-16",
+  "opt": 830,
+  "cap": 230,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.2,
+   "hit": 0.0,
+   "gap_med": 5.843373493975903,
+   "best_gap": 0.12048192771084337
+  },
+  "perm_pen_lam300": {
+   "feas": 0.55,
+   "hit": 0.0,
+   "gap_med": 8.072289156626505,
+   "best_gap": 0.12048192771084337
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 5.481927710843374,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 7.831325301204819,
+   "best_gap": 0.12048192771084337
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 6.867469879518072,
+   "best_gap": 0.12048192771084337
+  }
+ },
+ {
+  "name": "XSH-n20-k4-17",
+  "opt": 605,
+  "cap": 253,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 7.107438016528926
+  },
+  "perm_pen_lam300": {
+   "feas": 0.4,
+   "hit": 0.0,
+   "gap_med": 18.181818181818183,
+   "best_gap": 3.1404958677685952
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.05,
+   "gap_med": 14.380165289256198,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 10.082644628099173,
+   "best_gap": 5.950413223140496
+  },
+  "decod_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 16.52892561983471,
+   "best_gap": 1.1570247933884297
+  }
+ },
+ {
+  "name": "XSH-n20-k4-18",
+  "opt": 997,
+  "cap": 257,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 5.616850551654965,
+   "best_gap": 3.6108324974924773
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 5.616850551654965,
+   "best_gap": 1.0030090270812437
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 4.513540621865597,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.4,
+   "hit": 0.0,
+   "gap_med": 3.259779338014042,
+   "best_gap": 1.0030090270812437
+  },
+  "decod_lam300": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 6.770310932798395,
+   "best_gap": 0.9027081243731193
+  }
+ },
+ {
+  "name": "XSH-n20-k4-19",
+  "opt": 976,
+  "cap": 269,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 11.270491803278688
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 10.450819672131148,
+   "best_gap": 6.454918032786885
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 6.557377049180328,
+   "best_gap": 1.7418032786885247
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 1.7418032786885247,
+   "best_gap": 1.7418032786885247
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 7.991803278688525,
+   "best_gap": 1.7418032786885247
+  }
+ },
+ {
+  "name": "XSH-n20-k4-20",
+  "opt": 648,
+  "cap": 276,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.2,
+   "hit": 0.0,
+   "gap_med": 8.564814814814815,
+   "best_gap": 2.1604938271604937
+  },
+  "perm_pen_lam300": {
+   "feas": 0.6,
+   "hit": 0.05,
+   "gap_med": 3.08641975308642,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.2,
+   "gap_med": 2.7777777777777777,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 9.722222222222221
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.1,
+   "gap_med": 3.549382716049383,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-21",
+  "opt": 842,
+  "cap": 275,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 2.137767220902613,
+   "best_gap": 0.1187648456057007
+  },
+  "perm_pen_lam300": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 3.3847980997624703,
+   "best_gap": 0.5938242280285035
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 0.831353919239905,
+   "best_gap": 0.1187648456057007
+  },
+  "decod_lam30": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 0.5938242280285035,
+   "best_gap": 0.1187648456057007
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 0.7125890736342043,
+   "best_gap": 0.1187648456057007
+  }
+ },
+ {
+  "name": "XSH-n20-k4-22",
+  "opt": 760,
+  "cap": 253,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 7.368421052631579,
+   "best_gap": 7.368421052631579
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 14.078947368421053,
+   "best_gap": 4.868421052631579
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.8,
+   "hit": 0.05,
+   "gap_med": 8.75,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 6.381578947368421,
+   "best_gap": 2.8947368421052633
+  },
+  "decod_lam300": {
+   "feas": 0.75,
+   "hit": 0.05,
+   "gap_med": 9.736842105263158,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-23",
+  "opt": 851,
+  "cap": 258,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 6.580493537015276,
+   "best_gap": 1.527614571092832
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 10.105757931844888,
+   "best_gap": 6.462984723854289
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.05,
+   "gap_med": 6.81551116333725,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 11.104582843713278,
+   "best_gap": 9.165687426556993
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 10.223266745005876,
+   "best_gap": 5.052878965922444
+  }
+ },
+ {
+  "name": "XSH-n20-k4-24",
+  "opt": 725,
+  "cap": 205,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 2.5517241379310347,
+   "best_gap": 1.9310344827586208
+  },
+  "perm_pen_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 6.758620689655173,
+   "best_gap": 3.0344827586206895
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 3.1724137931034484,
+   "best_gap": 1.9310344827586208
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 5.241379310344827,
+   "best_gap": 0.9655172413793104
+  },
+  "decod_lam300": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 5.172413793103448,
+   "best_gap": 1.9310344827586208
+  }
+ },
+ {
+  "name": "XSH-n20-k4-25",
+  "opt": 462,
+  "cap": 240,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 2.2727272727272725,
+   "best_gap": 1.5151515151515151
+  },
+  "perm_pen_lam300": {
+   "feas": 0.4,
+   "hit": 0.05,
+   "gap_med": 6.277056277056277,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.15,
+   "gap_med": 1.5151515151515151,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.45,
+   "hit": 0.05,
+   "gap_med": 1.5151515151515151,
+   "best_gap": 0.0
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.15,
+   "gap_med": 1.948051948051948,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-26",
+  "opt": 688,
+  "cap": 299,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 1.9622093023255816,
+   "best_gap": 1.308139534883721
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.0,
+   "gap_med": 2.616279069767442,
+   "best_gap": 1.308139534883721
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 1.744186046511628,
+   "best_gap": 1.308139534883721
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 4.796511627906977
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 2.616279069767442,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-27",
+  "opt": 540,
+  "cap": 244,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 5.7407407407407405,
+   "best_gap": 5.7407407407407405
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 12.777777777777779,
+   "best_gap": 3.3333333333333335
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.75,
+   "hit": 0.0,
+   "gap_med": 9.25925925925926,
+   "best_gap": 0.9259259259259259
+  },
+  "decod_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 2.2222222222222223,
+   "best_gap": 0.9259259259259259
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 8.148148148148149,
+   "best_gap": 0.37037037037037035
+  }
+ },
+ {
+  "name": "XSH-n20-k4-28",
+  "opt": 669,
+  "cap": 211,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 13.004484304932735,
+   "best_gap": 13.004484304932735
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.4,
+   "hit": 0.1,
+   "gap_med": 13.67713004484305,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 1.9431988041853512
+  },
+  "decod_lam300": {
+   "feas": 0.55,
+   "hit": 0.05,
+   "gap_med": 13.004484304932735,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-29",
+  "opt": 658,
+  "cap": 229,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 6.155015197568389,
+   "best_gap": 5.319148936170213
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.0,
+   "gap_med": 5.319148936170213,
+   "best_gap": 2.735562310030395
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 5.319148936170213,
+   "best_gap": 0.7598784194528876
+  },
+  "decod_lam30": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 2.8875379939209727,
+   "best_gap": 0.45592705167173253
+  },
+  "decod_lam300": {
+   "feas": 0.75,
+   "hit": 0.05,
+   "gap_med": 5.015197568389058,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-30",
+  "opt": 685,
+  "cap": 262,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 10.94890510948905,
+   "best_gap": 10.94890510948905
+  },
+  "perm_pen_lam300": {
+   "feas": 0.5,
+   "hit": 0.0,
+   "gap_med": 10.437956204379562,
+   "best_gap": 2.9197080291970803
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.1,
+   "gap_med": 10.364963503649635,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 2.4817518248175183
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 6.131386861313868,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-31",
+  "opt": 445,
+  "cap": 259,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 7.078651685393258,
+   "best_gap": 2.4719101123595504
+  },
+  "perm_pen_lam300": {
+   "feas": 0.6,
+   "hit": 0.0,
+   "gap_med": 12.696629213483146,
+   "best_gap": 2.696629213483146
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 6.741573033707865,
+   "best_gap": 1.797752808988764
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 13.03370786516854,
+   "best_gap": 1.5730337078651686
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 6.179775280898877,
+   "best_gap": 1.1235955056179776
+  }
+ },
+ {
+  "name": "XSH-n20-k4-32",
+  "opt": 882,
+  "cap": 197,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.2,
+   "hit": 0.0,
+   "gap_med": 4.308390022675737,
+   "best_gap": 2.7210884353741496
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 6.916099773242631,
+   "best_gap": 4.761904761904762
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 3.061224489795918,
+   "best_gap": 0.22675736961451248
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 3.9682539682539684,
+   "best_gap": 2.494331065759637
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.05,
+   "gap_med": 3.854875283446712,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-33",
+  "opt": 568,
+  "cap": 250,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 18.485915492957748,
+   "best_gap": 18.485915492957748
+  },
+  "perm_pen_lam300": {
+   "feas": 0.5,
+   "hit": 0.1,
+   "gap_med": 15.757042253521126,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 10.91549295774648,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 0.528169014084507,
+   "best_gap": 0.352112676056338
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 9.154929577464788,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-34",
+  "opt": 891,
+  "cap": 270,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 4.7138047138047146,
+   "best_gap": 4.040404040404041
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.4,
+   "hit": 0.05,
+   "gap_med": 8.585858585858585,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "decod_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 6.846240179573513,
+   "best_gap": 4.040404040404041
+  }
+ },
+ {
+  "name": "XSH-n20-k4-35",
+  "opt": 707,
+  "cap": 284,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 15.134370579915135,
+   "best_gap": 12.446958981612447
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 12.022630834512023,
+   "best_gap": 8.345120226308346
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 9.900990099009901,
+   "best_gap": 0.8486562942008486
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 8.345120226308346,
+   "best_gap": 3.3946251768033946
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 10.466760961810468,
+   "best_gap": 0.8486562942008486
+  }
+ },
+ {
+  "name": "XSH-n20-k4-36",
+  "opt": 610,
+  "cap": 226,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 10.655737704918034,
+   "best_gap": 10.655737704918034
+  },
+  "perm_pen_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 7.868852459016393,
+   "best_gap": 0.6557377049180327
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.05,
+   "gap_med": 10.0,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 22.295081967213115
+  },
+  "decod_lam300": {
+   "feas": 1.0,
+   "hit": 0.0,
+   "gap_med": 7.049180327868852,
+   "best_gap": 0.6557377049180327
+  }
+ },
+ {
+  "name": "XSH-n20-k4-37",
+  "opt": 650,
+  "cap": 245,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 11.846153846153847,
+   "best_gap": 5.538461538461538
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.05,
+   "gap_med": 13.384615384615385,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.15,
+   "gap_med": 4.3076923076923075,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 17.692307692307693,
+   "best_gap": 9.384615384615385
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 6.307692307692308,
+   "best_gap": 0.7692307692307693
+  }
+ },
+ {
+  "name": "XSH-n20-k4-38",
+  "opt": 991,
+  "cap": 234,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 10.191725529767911,
+   "best_gap": 3.027245206861756
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.0,
+   "gap_med": 10.797174571140262,
+   "best_gap": 3.834510595358224
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 4.74268415741675,
+   "best_gap": 0.7063572149344097
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 3.027245206861756,
+   "best_gap": 1.917255297679112
+  },
+  "decod_lam300": {
+   "feas": 1.0,
+   "hit": 0.05,
+   "gap_med": 6.508577194752775,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-39",
+  "opt": 717,
+  "cap": 234,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 2.6499302649930265,
+   "best_gap": 2.6499302649930265
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 11.436541143654114,
+   "best_gap": 1.2552301255230125
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.0,
+   "gap_med": 8.368200836820083,
+   "best_gap": 1.2552301255230125
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 10.320781032078104
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.05,
+   "gap_med": 3.905160390516039,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-40",
+  "opt": 700,
+  "cap": 234,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 16.571428571428573,
+   "best_gap": 16.571428571428573
+  },
+  "perm_pen_lam300": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 16.285714285714285,
+   "best_gap": 4.857142857142857
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 7.428571428571429,
+   "best_gap": 4.857142857142857
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 8.571428571428571
+  },
+  "decod_lam300": {
+   "feas": 0.5,
+   "hit": 0.05,
+   "gap_med": 12.5,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-41",
+  "opt": 736,
+  "cap": 245,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 2.0380434782608696,
+   "best_gap": 2.0380434782608696
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 2.4456521739130435,
+   "best_gap": 0.9510869565217391
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.05,
+   "gap_med": 2.1739130434782608,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 1.2228260869565217,
+   "best_gap": 1.2228260869565217
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.15,
+   "gap_med": 1.2907608695652173,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-42",
+  "opt": 998,
+  "cap": 232,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 6.913827655310621,
+   "best_gap": 6.913827655310621
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 4.108216432865731,
+   "best_gap": 1.6032064128256514
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.7,
+   "hit": 0.0,
+   "gap_med": 4.008016032064128,
+   "best_gap": 2.7054108216432864
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 6.513026052104208,
+   "best_gap": 6.513026052104208
+  },
+  "decod_lam300": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 5.260521042084168,
+   "best_gap": 1.6032064128256514
+  }
+ },
+ {
+  "name": "XSH-n20-k4-43",
+  "opt": 465,
+  "cap": 240,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 20.43010752688172,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 15.483870967741936,
+   "best_gap": 1.5053763440860215
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.1,
+   "gap_med": 12.473118279569892,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 3.4408602150537635,
+   "best_gap": 1.5053763440860215
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 11.290322580645162,
+   "best_gap": 1.5053763440860215
+  }
+ },
+ {
+  "name": "XSH-n20-k4-44",
+  "opt": 973,
+  "cap": 235,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 2.2610483042137717,
+   "best_gap": 2.158273381294964
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 3.1860226104830422,
+   "best_gap": 2.158273381294964
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.75,
+   "hit": 0.0,
+   "gap_med": 3.1860226104830422,
+   "best_gap": 1.9527235354573484
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 3.4943473792394655,
+   "best_gap": 1.8499486125385407
+  },
+  "decod_lam300": {
+   "feas": 0.75,
+   "hit": 0.0,
+   "gap_med": 3.905447070914697,
+   "best_gap": 0.6166495375128469
+  }
+ },
+ {
+  "name": "XSH-n20-k4-45",
+  "opt": 1071,
+  "cap": 279,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 11.951447245564893
+  },
+  "perm_pen_lam300": {
+   "feas": 0.65,
+   "hit": 0.0,
+   "gap_med": 6.069094304388422,
+   "best_gap": 3.361344537815126
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.8,
+   "hit": 0.0,
+   "gap_med": 5.46218487394958,
+   "best_gap": 1.0270774976657329
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 4.761904761904762,
+   "best_gap": 2.8011204481792715
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.0,
+   "gap_med": 5.788982259570495,
+   "best_gap": 1.4005602240896358
+  }
+ },
+ {
+  "name": "XSH-n20-k4-46",
+  "opt": 812,
+  "cap": 210,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 4.802955665024631
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.0,
+   "gap_med": 3.8177339901477834,
+   "best_gap": 1.477832512315271
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 1.6009852216748768,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 1.8472906403940887
+  },
+  "decod_lam300": {
+   "feas": 0.7,
+   "hit": 0.0,
+   "gap_med": 2.647783251231527,
+   "best_gap": 1.477832512315271
+  }
+ },
+ {
+  "name": "XSH-n20-k4-47",
+  "opt": 583,
+  "cap": 266,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 1.8867924528301887,
+   "best_gap": 1.5437392795883362
+  },
+  "perm_pen_lam300": {
+   "feas": 0.2,
+   "hit": 0.05,
+   "gap_med": 2.4871355060034306,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.7,
+   "hit": 0.15,
+   "gap_med": 2.5728987993138936,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 13.379073756432247,
+   "best_gap": 10.806174957118353
+  },
+  "decod_lam300": {
+   "feas": 0.6,
+   "hit": 0.15,
+   "gap_med": 2.4013722126929675,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-48",
+  "opt": 544,
+  "cap": 220,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.3,
+   "hit": 0.05,
+   "gap_med": 3.7683823529411766,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.05,
+   "gap_med": 6.0661764705882355,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 3.7683823529411766,
+   "best_gap": 0.18382352941176472
+  },
+  "decod_lam30": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 4.595588235294118,
+   "best_gap": 3.3088235294117645
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 3.952205882352941,
+   "best_gap": 0.18382352941176472
+  }
+ },
+ {
+  "name": "XSH-n20-k4-49",
+  "opt": 1045,
+  "cap": 233,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.55,
+   "hit": 0.1,
+   "gap_med": 5.07177033492823,
+   "best_gap": 0.0
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 1.0,
+   "hit": 0.15,
+   "gap_med": 3.588516746411483,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": 4.019138755980861
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.05,
+   "gap_med": 6.124401913875598,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-50",
+  "opt": 627,
+  "cap": 245,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.2,
+   "hit": 0.0,
+   "gap_med": 0.47846889952153115,
+   "best_gap": 0.3189792663476874
+  },
+  "perm_pen_lam300": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 11.16427432216906,
+   "best_gap": 0.3189792663476874
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.15,
+   "gap_med": 0.3189792663476874,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.2,
+   "hit": 0.0,
+   "gap_med": 0.3189792663476874,
+   "best_gap": 0.3189792663476874
+  },
+  "decod_lam300": {
+   "feas": 0.95,
+   "hit": 0.35,
+   "gap_med": 0.3189792663476874,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-51",
+  "opt": 491,
+  "cap": 228,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 12.423625254582484,
+   "best_gap": 10.183299389002036
+  },
+  "perm_pen_lam300": {
+   "feas": 0.3,
+   "hit": 0.0,
+   "gap_med": 22.19959266802444,
+   "best_gap": 5.906313645621181
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 11.201629327902241,
+   "best_gap": 2.443991853360489
+  },
+  "decod_lam30": {
+   "feas": 0.15,
+   "hit": 0.05,
+   "gap_med": 0.6109979633401222,
+   "best_gap": 0.0
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 20.570264765784117,
+   "best_gap": 5.906313645621181
+  }
+ },
+ {
+  "name": "XSH-n20-k4-52",
+  "opt": 622,
+  "cap": 210,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 6.591639871382637,
+   "best_gap": 6.591639871382637
+  },
+  "perm_pen_lam300": {
+   "feas": 0.45,
+   "hit": 0.0,
+   "gap_med": 12.057877813504824,
+   "best_gap": 0.48231511254019294
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.95,
+   "hit": 0.05,
+   "gap_med": 5.466237942122186,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.1,
+   "hit": 0.0,
+   "gap_med": 3.778135048231511,
+   "best_gap": 0.48231511254019294
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.0,
+   "gap_med": 5.868167202572347,
+   "best_gap": 0.48231511254019294
+  }
+ },
+ {
+  "name": "XSH-n20-k4-53",
+  "opt": 967,
+  "cap": 297,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.15,
+   "hit": 0.0,
+   "gap_med": 15.6153050672182,
+   "best_gap": 11.168562564632886
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.2,
+   "gap_med": 7.34229576008273,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.25,
+   "hit": 0.0,
+   "gap_med": 1.2409513960703207,
+   "best_gap": 0.0
+  },
+  "decod_lam300": {
+   "feas": 0.85,
+   "hit": 0.1,
+   "gap_med": 10.858324715615305,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-54",
+  "opt": 791,
+  "cap": 198,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.0,
+   "hit": 0.0,
+   "gap_med": null,
+   "best_gap": null
+  },
+  "perm_pen_lam300": {
+   "feas": 0.35,
+   "hit": 0.0,
+   "gap_med": 7.079646017699115,
+   "best_gap": 4.04551201011378
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.9,
+   "hit": 0.1,
+   "gap_med": 7.332490518331227,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 14.917825537294563,
+   "best_gap": 14.917825537294563
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.05,
+   "gap_med": 8.280657395701642,
+   "best_gap": 0.0
+  }
+ },
+ {
+  "name": "XSH-n20-k4-55",
+  "opt": 617,
+  "cap": 289,
+  "load_ratio": 1.0,
+  "perm_pen_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 18.31442463533225,
+   "best_gap": 1.7828200972447326
+  },
+  "perm_pen_lam300": {
+   "feas": 0.5,
+   "hit": 0.0,
+   "gap_med": 22.366288492706644,
+   "best_gap": 0.3241491085899514
+  },
+  "perm_pen_lam300_x10": {
+   "feas": 0.85,
+   "hit": 0.15,
+   "gap_med": 7.6175040518638575,
+   "best_gap": 0.0
+  },
+  "decod_lam30": {
+   "feas": 0.05,
+   "hit": 0.0,
+   "gap_med": 26.904376012965965,
+   "best_gap": 11.66936790923825
+  },
+  "decod_lam300": {
+   "feas": 0.9,
+   "hit": 0.05,
+   "gap_med": 5.510534846029174,
+   "best_gap": 0.0
+  }
+ }
+]

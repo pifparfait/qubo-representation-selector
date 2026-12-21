@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.aux
+*.log
+!data/**/*.log
+*.out
+.env
+apikey.json
+*.token
+paper/
+figs/
+results/
+external/

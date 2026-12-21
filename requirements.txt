@@ -1,0 +1,12 @@
+numpy
+scipy
+numba
+networkx
+matplotlib
+dimod
+dwave-neal
+elkai
+fpylll
+qiskit>=1.0
+qiskit-aer
+qiskit-ibm-runtime

@@ -1,0 +1,75 @@
+{
+ "onehot n=8": {
+  "logical_qubits": 49,
+  "terms": 595,
+  "degree": 2,
+  "qubits_after_quadratization": 49,
+  "quadratic_terms": 546
+ },
+ "dw n=8": {
+  "logical_qubits": 42,
+  "terms": 533,
+  "degree": 2,
+  "qubits_after_quadratization": 42,
+  "quadratic_terms": 491
+ },
+ "binary n=8": {
+  "logical_qubits": 21,
+  "terms": 1078,
+  "degree": 6,
+  "qubits_after_quadratization": 49,
+  "quadratic_terms": 1113
+ },
+ "native n=8": {
+  "note": "permutation; QAOA with an XY mixer uses m*m qubits without penalty, or log2(m!) bits in theory",
+  "log2_factorial": 13
+ },
+ "onehot n=10": {
+  "logical_qubits": 81,
+  "terms": 1305,
+  "degree": 2,
+  "qubits_after_quadratization": 81,
+  "quadratic_terms": 1224
+ },
+ "dw n=10": {
+  "logical_qubits": 72,
+  "terms": 1263,
+  "degree": 2,
+  "qubits_after_quadratization": 72,
+  "quadratic_terms": 1191
+ },
+ "binary n=10": {
+  "logical_qubits": 36,
+  "terms": 8235,
+  "degree": 8,
+  "qubits_after_quadratization": 135,
+  "quadratic_terms": 8397
+ },
+ "native n=10": {
+  "note": "permutation; QAOA with an XY mixer uses m*m qubits without penalty, or log2(m!) bits in theory",
+  "log2_factorial": 19
+ },
+ "onehot n=16": {
+  "logical_qubits": 225,
+  "terms": 6315,
+  "degree": 2,
+  "qubits_after_quadratization": 225,
+  "quadratic_terms": 6090
+ },
+ "dw n=16": {
+  "logical_qubits": 210,
+  "terms": 6789,
+  "degree": 2,
+  "qubits_after_quadratization": 210,
+  "quadratic_terms": 6579
+ },
+ "binary n=16": {
+  "logical_qubits": 60,
+  "terms": 23850,
+  "degree": 8
+ },
+ "native n=16": {
+  "note": "permutation; QAOA with an XY mixer uses m*m qubits without penalty, or log2(m!) bits in theory",
+  "log2_factorial": 41
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "backend": "ibm_fez",
+ "jobs": {
+  "plain": "dck8e0pkg2os73elvobg",
+  "ibm": "dck8eh1kg2os73elvp40",
+  "total": "dck8f163bgfs73dq1eq0",
+  "cost": "dck8fccs3rfc73bbuoa0",
+  "mixer": "dck8h1m3bgfs73dq1hsg"
+ },
+ "shots_per_circuit": 4000,
+ "instances": 6,
+ "note": "aggregated over 6 instances (24000 shots); binomial 95% CI; full counts in data/hardware/batch4_twirling/hw_counts4.json",
+ "popt_feas_sub": {
+  "gap_xy": {
+   "plain": [
+    0.0018,
+    0.016,
+    0.1703
+   ],
+   "ibm": [
+    0.001,
+    0.0103,
+    0.1035
+   ],
+   "total": [
+    0.0016,
+    0.0128,
+    0.1406
+   ],
+   "cost": [
+    0.0013,
+    0.0143,
+    0.1567
+   ],
+   "mixer": [
+    0.0012,
+    0.0154,
+    0.1668
+   ]
+  },
+  "tsp_xy": {
+   "plain": [
+    0.0007,
+    0.0094,
+    0.0665
+   ],
+   "ibm": [
+    0.0003,
+    0.005,
+    0.0375
+   ],
+   "total": [
+    0.0006,
+    0.0073,
+    0.0474
+   ],
+   "cost": [
+    0.0005,
+    0.0072,
+    0.0488
+   ],
+   "mixer": [
+    0.0008,
+    0.0084,
+    0.0619
+   ]
+  },
+  "tsp_binary": {
+   "plain": [
+    0.0127,
+    0.1325,
+    null
+   ],
+   "ibm": [
+    0.0117,
+    0.1428,
+    null
+   ],
+   "total": [
+    0.0127,
+    0.1411,
+    null
+   ],
+   "cost": [
+    0.0093,
+    0.1395,
+    null
+   ],
+   "mixer": [
+    0.0152,
+    0.1434,
+    null
+   ]
+  }
+ },
+ "ci95_feas_approx": {
+  "gap_xy": 0.0015,
+  "tsp_xy": 0.0011,
+  "tsp_binary": 0.0044
+ }
+}

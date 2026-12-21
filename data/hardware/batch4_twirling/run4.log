@@ -1,0 +1,10 @@
+qiskit_runtime_service.__init__:WARNING:2026-12-20 20:55:12,615: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService().
+qiskit_runtime_service.backends:WARNING:2026-12-20 20:55:12,615: Using instance: open-instance, plan: open
+backend: ibm_fez
+usage: {'instance_id': 'crn:v1:bluemix:public:quantum-computing:us-east:a/0c300e830357464b8731e42fef0008d7:ca706259-fad8-4fb0-816f-e297cffeb8de::', 'plan_id': '850b21a7-71de-4e53-9441-1abdd202f35d', 'usage_consumed_seconds': 128, 'usage_consumed_ru': 2.048115, 'usage_period': {'start_time': '2026-11-23T01:55:14.004Z', 'end_time': '2026-12-21T01:55:14.004Z'}, 'usage_limit_seconds': 600, 'usage_limit_ru': 10, 'usage_limit_reached': False, 'usage_remaining_seconds': 472}
+plain job id: dck8e0pkg2os73elvobg
+ibm job id: dck8eh1kg2os73elvp40
+total job id: dck8f163bgfs73dq1eq0
+cost job id: dck8fccs3rfc73bbuoa0
+mixer job id: dck8h1m3bgfs73dq1hsg
+done

@@ -1,0 +1,116 @@
+{
+ "Max-Cut (n=16)": {
+  "standard": {
+   "variant": {
+    "fix0": false
+   },
+   "nvars": 16.0,
+   "nquad": 50.1,
+   "rng": 4.75,
+   "feas": 100.0,
+   "gap": 0.0,
+   "solved": 10,
+   "nofeas": 0
+  },
+  "improved": {
+   "variant": {
+    "fix0": true
+   },
+   "nvars": 15.0,
+   "nquad": 43.3,
+   "rng": 4.75,
+   "feas": 100.0,
+   "gap": 0.0,
+   "solved": 10,
+   "nofeas": 0
+  }
+ },
+ "TSP (8 cities)": {
+  "standard": {
+   "variant": {
+    "fix0": false,
+    "A": 8.0
+   },
+   "nvars": 64.0,
+   "nquad": 896.0,
+   "rng": 130.02956766696317,
+   "feas": 100.0,
+   "gap": 6.106289711460645,
+   "solved": 2,
+   "nofeas": 0
+  },
+  "improved": {
+   "variant": {
+    "fix0": false,
+    "A": 1.5
+   },
+   "nvars": 64.0,
+   "nquad": 896.0,
+   "rng": 24.380543937555597,
+   "feas": 85.49999999999999,
+   "gap": -1.583608173089284e-15,
+   "solved": 10,
+   "nofeas": 0
+  }
+ },
+ "Portfolio (20 assets, K<=5)": {
+  "standard": {
+   "variant": {
+    "enc": "slack",
+    "lam": 1.0
+   },
+   "nvars": 23.0,
+   "nquad": 253.0,
+   "rng": 34.69395881866987,
+   "feas": 99.75,
+   "gap": 0.0,
+   "solved": 10,
+   "nofeas": 0
+  },
+  "improved": {
+   "variant": {
+    "enc": "unbal",
+    "l1": 0.1,
+    "l2": 1.0
+   },
+   "nvars": 20.0,
+   "nquad": 190.0,
+   "rng": 20.376831580501644,
+   "feas": 99.95,
+   "gap": 0.0,
+   "solved": 10,
+   "nofeas": 0
+  }
+ },
+ "Scheduling GAP (8 tasks x 3 machines)": {
+  "standard": {
+   "variant": {
+    "enc": "slack",
+    "A": 2.0,
+    "lam": 1.0
+   },
+   "nvars": 36.0,
+   "nquad": 222.0,
+   "rng": 27.388157894736842,
+   "feas": 16.7,
+   "gap": 6.851999721566786,
+   "solved": 4,
+   "nofeas": 0
+  },
+  "improved": {
+   "variant": {
+    "enc": "unbal",
+    "A": 1.0,
+    "l1": 0.1,
+    "l2": 0.01
+   },
+   "nvars": 24.0,
+   "nquad": 108.0,
+   "rng": 25.0,
+   "feas": 71.95,
+   "gap": 0.3225806451612903,
+   "solved": 9,
+   "nofeas": 0
+  }
+ }
+}

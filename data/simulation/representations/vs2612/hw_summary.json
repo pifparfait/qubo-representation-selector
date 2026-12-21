@@ -1,0 +1,74 @@
+{
+ "backend": "ibm_fez",
+ "job_id": "dck63ukf4m3s73cfnfv0",
+ "shots": 2000,
+ "note": "full counts in data/hardware/lehmer_vs2612/hw_counts.json",
+ "rows": [
+  {
+   "name": "gap_surj_s0",
+   "n": 10,
+   "twoq": 287,
+   "ideal": 0.0356,
+   "noisy": 0.033,
+   "hw": 0.0235,
+   "rand": 0.0117,
+   "hw_feas": 0.161,
+   "rand_feas": 0.117
+  },
+  {
+   "name": "gap_surj_s1",
+   "n": 10,
+   "twoq": 287,
+   "ideal": 0.0061,
+   "noisy": 0.002,
+   "hw": 0.002,
+   "rand": 0.002,
+   "hw_feas": 0.055,
+   "rand_feas": 0.039
+  },
+  {
+   "name": "gap_surjopt_s0",
+   "n": 10,
+   "twoq": 488,
+   "ideal": 0.0259,
+   "noisy": 0.02,
+   "hw": 0.0095,
+   "rand": 0.0234,
+   "hw_feas": 0.071,
+   "rand_feas": 0.129
+  },
+  {
+   "name": "gap_surjopt_s1",
+   "n": 10,
+   "twoq": 500,
+   "ideal": 0.0081,
+   "noisy": 0.007,
+   "hw": 0.004,
+   "rand": 0.0078,
+   "hw_feas": 0.042,
+   "rand_feas": 0.053
+  },
+  {
+   "name": "tsp_lehmer_s0",
+   "n": 5,
+   "twoq": 143,
+   "ideal": 0.0221,
+   "noisy": 0.042,
+   "hw": 0.0375,
+   "rand": 0.0625,
+   "hw_feas": 1.0,
+   "rand_feas": 1.0
+  },
+  {
+   "name": "tsp_lehmer_s1",
+   "n": 5,
+   "twoq": 143,
+   "ideal": 0.2263,
+   "noisy": 0.176,
+   "hw": 0.1405,
+   "rand": 0.0938,
+   "hw_feas": 1.0,
+   "rand_feas": 1.0
+  }
+ ]
+}

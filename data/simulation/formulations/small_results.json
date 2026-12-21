@@ -1,0 +1,68 @@
+{
+ "m=3 standard": {
+  "solved": [
+   0,
+   1,
+   0
+  ],
+  "hit": 0.013888888888888888,
+  "tts_med": Infinity,
+  "nv": 20,
+  "nq": 189.91666666666666
+ },
+ "m=3 standard normalized": {
+  "solved": [
+   1,
+   1,
+   0
+  ],
+  "hit": 0.027777777777777776,
+  "tts_med": Infinity,
+  "nv": 20,
+  "nq": 189.91666666666666
+ },
+ "m=3 lattice LLL": {
+  "solved": [
+   11,
+   11,
+   11
+  ],
+  "hit": 13.416666666666666,
+  "tts_med": 0.0555688328529796,
+  "nv": 34,
+  "nq": 488.3333333333333
+ },
+ "m=4 standard": {
+  "solved": [
+   0,
+   0,
+   0
+  ],
+  "hit": 0.0,
+  "tts_med": Infinity,
+  "nv": 30,
+  "nq": 435.0
+ },
+ "m=4 standard normalized": {
+  "solved": [
+   0,
+   0,
+   0
+  ],
+  "hit": 0.0,
+  "tts_med": Infinity,
+  "nv": 30,
+  "nq": 435.0
+ },
+ "m=4 lattice LLL": {
+  "solved": [
+   6,
+   8,
+   8
+  ],
+  "hit": 0.49444444444444446,
+  "tts_med": 7.093293773793321,
+  "nv": 52,
+  "nq": 1185.3333333333333
+ }
+}

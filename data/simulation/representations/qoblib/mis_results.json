@@ -1,0 +1,530 @@
+[
+ {
+  "name": "karate",
+  "n": 34,
+  "m": 78,
+  "opt": 20,
+  "qubo_A2": {
+   "hit": 0.9333333333333333,
+   "feas": 1.0,
+   "best": 20,
+   "mean_feas": 19.933333333333334
+  },
+  "qubo_A1.2": {
+   "hit": 0.9666666666666667,
+   "feas": 0.9666666666666667,
+   "best": 20,
+   "mean_feas": 20.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 20,
+   "mean_feas": 20.0
+  }
+ },
+ {
+  "name": "chesapeake",
+  "n": 39,
+  "m": 170,
+  "opt": 17,
+  "qubo_A2": {
+   "hit": 0.26666666666666666,
+   "feas": 1.0,
+   "best": 17,
+   "mean_feas": 16.266666666666666
+  },
+  "qubo_A1.2": {
+   "hit": 0.6666666666666666,
+   "feas": 0.9666666666666667,
+   "best": 17,
+   "mean_feas": 16.689655172413794
+  },
+  "native": {
+   "hit": 0.8666666666666667,
+   "feas": 1.0,
+   "best": 17,
+   "mean_feas": 16.866666666666667
+  }
+ },
+ {
+  "name": "johnson8-2-4",
+  "n": 28,
+  "m": 210,
+  "opt": 7,
+  "qubo_A2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 7,
+   "mean_feas": 7.0
+  },
+  "qubo_A1.2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 7,
+   "mean_feas": 7.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 7,
+   "mean_feas": 7.0
+  }
+ },
+ {
+  "name": "johnson8-4-4",
+  "n": 70,
+  "m": 1855,
+  "opt": 5,
+  "qubo_A2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 5,
+   "mean_feas": 5.0
+  },
+  "qubo_A1.2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 5,
+   "mean_feas": 5.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 5,
+   "mean_feas": 5.0
+  }
+ },
+ {
+  "name": "hamming6-2",
+  "n": 64,
+  "m": 1824,
+  "opt": 2,
+  "qubo_A2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 2,
+   "mean_feas": 2.0
+  },
+  "qubo_A1.2": {
+   "hit": 0.8333333333333334,
+   "feas": 0.8333333333333334,
+   "best": 2,
+   "mean_feas": 2.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 2,
+   "mean_feas": 2.0
+  }
+ },
+ {
+  "name": "hamming6-4",
+  "n": 64,
+  "m": 704,
+  "opt": 12,
+  "qubo_A2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 12,
+   "mean_feas": 12.0
+  },
+  "qubo_A1.2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 12,
+   "mean_feas": 12.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 12,
+   "mean_feas": 12.0
+  }
+ },
+ {
+  "name": "sloane_1dc_64",
+  "n": 64,
+  "m": 543,
+  "opt": 10,
+  "qubo_A2": {
+   "hit": 0.1,
+   "feas": 1.0,
+   "best": 10,
+   "mean_feas": 8.7
+  },
+  "qubo_A1.2": {
+   "hit": 0.36666666666666664,
+   "feas": 1.0,
+   "best": 10,
+   "mean_feas": 9.366666666666667
+  },
+  "native": {
+   "hit": 0.8666666666666667,
+   "feas": 1.0,
+   "best": 10,
+   "mean_feas": 9.866666666666667
+  }
+ },
+ {
+  "name": "MANN-a9",
+  "n": 45,
+  "m": 918,
+  "opt": 3,
+  "qubo_A2": {
+   "hit": 0.8666666666666667,
+   "feas": 1.0,
+   "best": 3,
+   "mean_feas": 2.8666666666666667
+  },
+  "qubo_A1.2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 3,
+   "mean_feas": 3.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 3,
+   "mean_feas": 3.0
+  }
+ },
+ {
+  "name": "keller4",
+  "n": 171,
+  "m": 5100,
+  "opt": 11,
+  "qubo_A2": {
+   "hit": 0.4,
+   "feas": 1.0,
+   "best": 11,
+   "mean_feas": 9.866666666666667
+  },
+  "qubo_A1.2": {
+   "hit": 0.8333333333333334,
+   "feas": 0.9666666666666667,
+   "best": 11,
+   "mean_feas": 10.724137931034482
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 11,
+   "mean_feas": 11.0
+  }
+ },
+ {
+  "name": "C125-9",
+  "n": 125,
+  "m": 787,
+  "opt": 34,
+  "qubo_A2": {
+   "hit": 0.1,
+   "feas": 1.0,
+   "best": 34,
+   "mean_feas": 32.06666666666667
+  },
+  "qubo_A1.2": {
+   "hit": 0.4666666666666667,
+   "feas": 0.9,
+   "best": 34,
+   "mean_feas": 33.370370370370374
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 34,
+   "mean_feas": 34.0
+  }
+ },
+ {
+  "name": "brock200-1",
+  "n": 200,
+  "m": 14834,
+  "opt": 6,
+  "qubo_A2": {
+   "hit": 0.3333333333333333,
+   "feas": 1.0,
+   "best": 6,
+   "mean_feas": 5.2
+  },
+  "qubo_A1.2": {
+   "hit": 0.6666666666666666,
+   "feas": 0.9666666666666667,
+   "best": 6,
+   "mean_feas": 5.689655172413793
+  },
+  "native": {
+   "hit": 0.9666666666666667,
+   "feas": 1.0,
+   "best": 6,
+   "mean_feas": 5.966666666666667
+  }
+ },
+ {
+  "name": "brock200-2",
+  "n": 200,
+  "m": 10024,
+  "opt": 12,
+  "qubo_A2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 10,
+   "mean_feas": 8.533333333333333
+  },
+  "qubo_A1.2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 11,
+   "mean_feas": 9.4
+  },
+  "native": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 11,
+   "mean_feas": 9.766666666666667
+  }
+ },
+ {
+  "name": "brock200-3",
+  "n": 200,
+  "m": 12048,
+  "opt": 9,
+  "qubo_A2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 8,
+   "mean_feas": 7.0
+  },
+  "qubo_A1.2": {
+   "hit": 0.06666666666666667,
+   "feas": 1.0,
+   "best": 9,
+   "mean_feas": 7.8
+  },
+  "native": {
+   "hit": 0.2,
+   "feas": 1.0,
+   "best": 9,
+   "mean_feas": 8.2
+  }
+ },
+ {
+  "name": "brock200-4",
+  "n": 200,
+  "m": 13089,
+  "opt": 8,
+  "qubo_A2": {
+   "hit": 0.06666666666666667,
+   "feas": 1.0,
+   "best": 8,
+   "mean_feas": 6.4
+  },
+  "qubo_A1.2": {
+   "hit": 0.2,
+   "feas": 1.0,
+   "best": 8,
+   "mean_feas": 6.933333333333334
+  },
+  "native": {
+   "hit": 0.26666666666666666,
+   "feas": 1.0,
+   "best": 8,
+   "mean_feas": 7.2
+  }
+ },
+ {
+  "name": "gen200_p0-9_44",
+  "n": 200,
+  "m": 1990,
+  "opt": 44,
+  "qubo_A2": {
+   "hit": 0.03333333333333333,
+   "feas": 1.0,
+   "best": 44,
+   "mean_feas": 35.7
+  },
+  "qubo_A1.2": {
+   "hit": 0.26666666666666666,
+   "feas": 0.9666666666666667,
+   "best": 44,
+   "mean_feas": 39.93103448275862
+  },
+  "native": {
+   "hit": 0.4666666666666667,
+   "feas": 1.0,
+   "best": 44,
+   "mean_feas": 41.4
+  }
+ },
+ {
+  "name": "c-fat200-1",
+  "n": 200,
+  "m": 1534,
+  "opt": 18,
+  "qubo_A2": {
+   "hit": 0.7,
+   "feas": 1.0,
+   "best": 18,
+   "mean_feas": 17.666666666666668
+  },
+  "qubo_A1.2": {
+   "hit": 0.5333333333333333,
+   "feas": 0.5666666666666667,
+   "best": 18,
+   "mean_feas": 17.941176470588236
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 18,
+   "mean_feas": 18.0
+  }
+ },
+ {
+  "name": "johnson16-2-4",
+  "n": 120,
+  "m": 5460,
+  "opt": 15,
+  "qubo_A2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 15,
+   "mean_feas": 15.0
+  },
+  "qubo_A1.2": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 15,
+   "mean_feas": 15.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 15,
+   "mean_feas": 15.0
+  }
+ },
+ {
+  "name": "sloane_1dc_128",
+  "n": 128,
+  "m": 1471,
+  "opt": 16,
+  "qubo_A2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 15,
+   "mean_feas": 13.866666666666667
+  },
+  "qubo_A1.2": {
+   "hit": 0.3333333333333333,
+   "feas": 1.0,
+   "best": 16,
+   "mean_feas": 15.2
+  },
+  "native": {
+   "hit": 0.7,
+   "feas": 1.0,
+   "best": 16,
+   "mean_feas": 15.7
+  }
+ },
+ {
+  "name": "sloane_2dc_128",
+  "n": 128,
+  "m": 5173,
+  "opt": 5,
+  "qubo_A2": {
+   "hit": 0.7,
+   "feas": 1.0,
+   "best": 5,
+   "mean_feas": 4.666666666666667
+  },
+  "qubo_A1.2": {
+   "hit": 0.9333333333333333,
+   "feas": 0.9333333333333333,
+   "best": 5,
+   "mean_feas": 5.0
+  },
+  "native": {
+   "hit": 1.0,
+   "feas": 1.0,
+   "best": 5,
+   "mean_feas": 5.0
+  }
+ },
+ {
+  "name": "frb45-21-3",
+  "n": 945,
+  "m": 58245,
+  "opt": 45,
+  "qubo_A2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 38,
+   "mean_feas": 35.36666666666667
+  },
+  "qubo_A1.2": {
+   "hit": 0.0,
+   "feas": 0.9,
+   "best": 41,
+   "mean_feas": 38.851851851851855
+  },
+  "native": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 42,
+   "mean_feas": 40.7
+  }
+ },
+ {
+  "name": "frb50-23-3",
+  "n": 1150,
+  "m": 81068,
+  "opt": 50,
+  "qubo_A2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 42,
+   "mean_feas": 39.5
+  },
+  "qubo_A1.2": {
+   "hit": 0.0,
+   "feas": 0.9333333333333333,
+   "best": 45,
+   "mean_feas": 43.107142857142854
+  },
+  "native": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 47,
+   "mean_feas": 45.1
+  }
+ },
+ {
+  "name": "brock400-1",
+  "n": 400,
+  "m": 20077,
+  "opt": 27,
+  "qubo_A2": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 23,
+   "mean_feas": 20.133333333333333
+  },
+  "qubo_A1.2": {
+   "hit": 0.0,
+   "feas": 0.9333333333333333,
+   "best": 24,
+   "mean_feas": 22.142857142857142
+  },
+  "native": {
+   "hit": 0.0,
+   "feas": 1.0,
+   "best": 25,
+   "mean_feas": 22.933333333333334
+  }
+ }
+]

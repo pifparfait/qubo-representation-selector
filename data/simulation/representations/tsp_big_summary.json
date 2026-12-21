@@ -1,0 +1,826 @@
+{
+ "8": {
+  "NI": 10,
+  "exact": true,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     1.0
+    ],
+    "qubits": 49,
+    "solved": 7,
+    "p": 0.017,
+    "feas": 1.0,
+    "pen": 22.09541110737259,
+    "best": 0.0,
+    "secs": 0.6018273830413818
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     1.0
+    ],
+    "qubits": 42,
+    "solved": 5,
+    "p": 0.009,
+    "feas": 0.992,
+    "pen": 29.15802915929016,
+    "best": 0.5853321771014705,
+    "secs": 0.5462045669555664
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     1.0
+    ],
+    "qubits": 21,
+    "solved": 9,
+    "p": 0.016999999999999998,
+    "feas": 0.982,
+    "pen": 23.171030842411177,
+    "best": 0.0,
+    "secs": 0.3334998369216919
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 49,
+    "solved": 10,
+    "p": 0.843,
+    "feas": 1.0,
+    "pen": 0.40897190443953885,
+    "best": 0.0,
+    "secs": 0.0809624195098877
+   }
+  },
+  "onehot_default": {
+   "solved": 7,
+   "p": 0.017,
+   "feas": 1.0,
+   "pen": 22.09541110737259,
+   "best": 0.0,
+   "secs": 0.6018273830413818
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 8,
+    "p": 0.018000000000000002,
+    "pen": 23.00234708860387,
+    "best": 0.0,
+    "picks": [
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.5",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 10,
+    "p": 0.843,
+    "pen": 0.40897190443953885,
+    "best": 0.0,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 7,
+    "p": 0.014000000000000002,
+    "pen": 25.579992174755205,
+    "best": 0.0,
+    "picks": [
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.5"
+    ]
+   }
+  }
+ },
+ "10": {
+  "NI": 10,
+  "exact": true,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     1.0
+    ],
+    "qubits": 81,
+    "solved": 1,
+    "p": 0.001,
+    "feas": 1.0,
+    "pen": 36.3393000451508,
+    "best": 3.3870494767819235,
+    "secs": 1.0336804866790772
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     1.0
+    ],
+    "qubits": 72,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.9479999999999998,
+    "pen": 47.708992572177166,
+    "best": 7.908724768872892,
+    "secs": 0.992022705078125
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     1.0
+    ],
+    "qubits": 36,
+    "solved": 3,
+    "p": 0.003,
+    "feas": 0.9560000000000001,
+    "pen": 34.91951554863853,
+    "best": 1.918913317132522,
+    "secs": 0.5134048461914062
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 81,
+    "solved": 10,
+    "p": 0.713,
+    "feas": 1.0,
+    "pen": 0.7179773460221757,
+    "best": 0.0,
+    "secs": 0.1574192762374878
+   }
+  },
+  "onehot_default": {
+   "solved": 1,
+   "p": 0.001,
+   "feas": 1.0,
+   "pen": 36.3393000451508,
+   "best": 3.3870494767819235,
+   "secs": 1.0336804866790772
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 1,
+    "p": 0.001,
+    "pen": 36.3393000451508,
+    "best": 3.3870494767819235,
+    "picks": [
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 10,
+    "p": 0.713,
+    "pen": 0.7179773460221757,
+    "best": 0.0,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 3,
+    "p": 0.003,
+    "pen": 35.170926816873916,
+    "best": 1.918913317132522,
+    "picks": [
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.0"
+    ]
+   }
+  }
+ },
+ "12": {
+  "NI": 10,
+  "exact": true,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     1.0
+    ],
+    "qubits": 121,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 1.0,
+    "pen": 47.93491957426778,
+    "best": 10.203554596067999,
+    "secs": 1.6193070888519288
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     1.0
+    ],
+    "qubits": 110,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.8390000000000001,
+    "pen": 66.57571964659374,
+    "best": 16.13564453516019,
+    "secs": 1.5521638870239258
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     1.0
+    ],
+    "qubits": 44,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.99,
+    "pen": 44.397649942936866,
+    "best": 8.504737607820521,
+    "secs": 0.6734366655349732
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 121,
+    "solved": 10,
+    "p": 0.6020000000000001,
+    "feas": 1.0,
+    "pen": 1.2770668404794128,
+    "best": 0.0,
+    "secs": 0.26188054084777834
+   }
+  },
+  "onehot_default": {
+   "solved": 0,
+   "p": 0.0,
+   "feas": 1.0,
+   "pen": 47.93491957426778,
+   "best": 10.203554596067999,
+   "secs": 1.6193070888519288
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 1,
+    "p": 0.001,
+    "pen": 46.52119197435185,
+    "best": 8.085543094202944,
+    "picks": [
+     "onehot@1.0",
+     "onehot@0.5",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@0.5",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 10,
+    "p": 0.6020000000000001,
+    "pen": 1.2770668404794128,
+    "best": 0.0,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 48.41675608300791,
+    "best": 12.92254674509648,
+    "picks": [
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.5"
+    ]
+   }
+  }
+ },
+ "15": {
+  "NI": 10,
+  "exact": true,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     1.0
+    ],
+    "qubits": 196,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 1.0,
+    "pen": 66.6355419899598,
+    "best": 23.03215621583513,
+    "secs": 2.4948590993881226
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     1.0
+    ],
+    "qubits": 182,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.5640000000000001,
+    "pen": 90.47034161623685,
+    "best": 41.958620306652605,
+    "secs": 2.6886686086654663
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     1.0
+    ],
+    "qubits": 56,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.986,
+    "pen": 65.3272335000961,
+    "best": 25.782649045023774,
+    "secs": 0.8207629919052124
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 196,
+    "solved": 10,
+    "p": 0.4760000000000001,
+    "feas": 1.0,
+    "pen": 1.9871974234531673,
+    "best": 0.0,
+    "secs": 0.4127681255340576
+   }
+  },
+  "onehot_default": {
+   "solved": 0,
+   "p": 0.0,
+   "feas": 1.0,
+   "pen": 66.6355419899598,
+   "best": 23.03215621583513,
+   "secs": 2.4948590993881226
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 65.21943348216378,
+    "best": 22.800041464613802,
+    "picks": [
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@0.5",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.5"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 10,
+    "p": 0.4760000000000001,
+    "pen": 1.9871974234531673,
+    "best": 0.0,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 66.74489028825545,
+    "best": 25.782649045023774,
+    "picks": [
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.0"
+    ]
+   }
+  }
+ },
+ "20": {
+  "NI": 10,
+  "exact": true,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     0.5
+    ],
+    "qubits": 361,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.454,
+    "pen": 72.81176391777866,
+    "best": 15.0013971004252,
+    "secs": 4.842045402526855
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     0.5
+    ],
+    "qubits": 342,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.0,
+    "pen": 100.0,
+    "best": 100.0,
+    "secs": 5.520897960662841
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     1.0
+    ],
+    "qubits": 95,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.9289999999999999,
+    "pen": 86.29269145256654,
+    "best": 46.2302366813318,
+    "secs": 1.4658944368362428
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 361,
+    "solved": 10,
+    "p": 0.31500000000000006,
+    "feas": 1.0,
+    "pen": 2.9011409203454632,
+    "best": 0.0,
+    "secs": 1.0330767154693603
+   }
+  },
+  "onehot_default": {
+   "solved": 0,
+   "p": 0.0,
+   "feas": 1.0,
+   "pen": 92.1398734564302,
+   "best": 40.75028499117354,
+   "secs": 5.085212755203247
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 89.19043348765972,
+    "best": 40.75028499117354,
+    "picks": [
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@0.5"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 10,
+    "p": 0.31500000000000006,
+    "pen": 2.9011409203454632,
+    "best": 0.0,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 99.11589849707183,
+    "best": 46.38437347165276,
+    "picks": [
+     "binary@1.5",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.5",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.5",
+     "binary@1.5"
+    ]
+   }
+  }
+ },
+ "30": {
+  "NI": 5,
+  "exact": false,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     0.5
+    ],
+    "qubits": 841,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.484,
+    "pen": 86.08773844272501,
+    "best": 46.872470804093794,
+    "secs": 11.11306881904602
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     0.5
+    ],
+    "qubits": 812,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.0,
+    "pen": 100.0,
+    "best": 100.0,
+    "secs": 13.983851718902589
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     0.5
+    ],
+    "qubits": 145,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.154,
+    "pen": 96.76575774047197,
+    "best": 58.96105745094009,
+    "secs": 2.7647189140319823
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 841,
+    "solved": 5,
+    "p": 0.098,
+    "feas": 1.0,
+    "pen": 6.409348682408664,
+    "best": 0.0,
+    "secs": 3.641900968551636
+   }
+  },
+  "onehot_default": {
+   "solved": 0,
+   "p": 0.0,
+   "feas": 1.0,
+   "pen": 139.07897018202578,
+   "best": 84.99978684739116,
+   "secs": 11.328748893737792
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 127.70329703458412,
+    "best": 84.1722663193713,
+    "picks": [
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@0.5"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 5,
+    "p": 0.098,
+    "pen": 6.409348682408664,
+    "best": 0.0,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 136.58795942794026,
+    "best": 82.92450956530641,
+    "picks": [
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0"
+    ]
+   }
+  }
+ },
+ "50": {
+  "NI": 5,
+  "exact": false,
+  "per_enc": {
+   "onehot": {
+    "conf": [
+     "onehot",
+     0.5
+    ],
+    "qubits": 2401,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.712,
+    "pen": 114.00215366905977,
+    "best": 85.13969063619737,
+    "secs": 42.367299461364745
+   },
+   "dw": {
+    "conf": [
+     "dw",
+     0.5
+    ],
+    "qubits": 2352,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.0,
+    "pen": 100.0,
+    "best": 100.0,
+    "secs": 52.52822418212891
+   },
+   "binary": {
+    "conf": [
+     "binary",
+     0.5
+    ],
+    "qubits": 294,
+    "solved": 0,
+    "p": 0.0,
+    "feas": 0.05399999999999999,
+    "pen": 101.17422190834631,
+    "best": 110.8500842932396,
+    "secs": 6.800516510009766
+   },
+   "native": {
+    "conf": [
+     "native",
+     0.0
+    ],
+    "qubits": 2401,
+    "solved": 2,
+    "p": 0.004,
+    "feas": 1.0,
+    "pen": 9.490083828814807,
+    "best": 0.03201934176134765,
+    "secs": 19.09243474006653
+   }
+  },
+  "onehot_default": {
+   "solved": 0,
+   "p": 0.0,
+   "feas": 1.0,
+   "pen": 213.9121903014596,
+   "best": 168.09424200085175,
+   "secs": 40.11680006980896
+  },
+  "selector": {
+   "quadratic_annealer": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 213.9121903014596,
+    "best": 168.09424200085175,
+    "picks": [
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0",
+     "onehot@1.0"
+    ]
+   },
+   "qaoa_hubo_xy": {
+    "solved": 2,
+    "p": 0.004,
+    "pen": 9.490083828814807,
+    "best": 0.03201934176134765,
+    "picks": [
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0",
+     "native@0.0"
+    ]
+   },
+   "few_qubits(<=1.2*m*log2m)": {
+    "solved": 0,
+    "p": 0.0,
+    "pen": 188.06059021159223,
+    "best": 149.97288910232527,
+    "picks": [
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0",
+     "binary@1.0"
+    ]
+   }
+  }
+ }
+}

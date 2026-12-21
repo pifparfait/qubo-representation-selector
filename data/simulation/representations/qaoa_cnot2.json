@@ -1,0 +1,56 @@
+{
+ "GAP 5x3 onehot": {
+  "qubits": 15,
+  "cx_logical": 90,
+  "cx_routed": 215,
+  "depth": 104
+ },
+ "GAP 5x3 dw": {
+  "qubits": 10,
+  "cx_logical": 90,
+  "cx_routed": 211,
+  "depth": 161
+ },
+ "GAP 5x3 binary": {
+  "qubits": 10,
+  "cx_logical": 198,
+  "cx_routed": 485,
+  "depth": 394
+ },
+ "GAP 5x3 native": {
+  "qubits": 15,
+  "cx_logical": 90,
+  "cx_routed": 220,
+  "depth": 119
+ },
+ "TSP 5 onehot": {
+  "qubits": 16,
+  "cx_logical": 168,
+  "cx_routed": 518,
+  "depth": 237
+ },
+ "TSP 5 dw": {
+  "qubits": 12,
+  "cx_logical": 112,
+  "cx_routed": 289,
+  "depth": 211
+ },
+ "TSP 5 binary": {
+  "qubits": 8,
+  "cx_logical": 112,
+  "cx_routed": 229,
+  "depth": 235
+ },
+ "TSP 5 native": {
+  "qubits": 16,
+  "cx_logical": 152,
+  "cx_routed": 484,
+  "depth": 226
+ },
+ "TSP 5 perm": {
+  "qubits": 17,
+  "cx_logical": 408,
+  "cx_routed": 1210,
+  "depth": 999
+ }
+}

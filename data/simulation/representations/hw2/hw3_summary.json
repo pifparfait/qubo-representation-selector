@@ -1,0 +1,67 @@
+{
+ "backend": "ibm_fez",
+ "shots": 2000,
+ "jobs": {
+  "plain": "dck7q0ss3rfc73bbu03g",
+  "twirl_gates": "dck7r763bgfs73dq0nh0",
+  "twirl_meas": "dck7rchkg2os73elv2fg",
+  "dd": "dck7rfss3rfc73bbu1j0"
+ },
+ "means_popt_feas": {
+  "tsp_xy": {
+   "plain": [
+    0.0035,
+    0.0313
+   ],
+   "twirl_gates": [
+    0.0012,
+    0.0153
+   ],
+   "twirl_meas": [
+    0.0028,
+    0.0353
+   ],
+   "dd": [
+    0.0023,
+    0.0338
+   ]
+  },
+  "gap_xy": {
+   "plain": [
+    0.0033,
+    0.0178
+   ],
+   "twirl_gates": [
+    0.0023,
+    0.0122
+   ],
+   "twirl_meas": [
+    0.0025,
+    0.021
+   ],
+   "dd": [
+    0.0035,
+    0.0172
+   ]
+  },
+  "tsp_binary": {
+   "plain": [
+    0.0083,
+    0.102
+   ],
+   "twirl_gates": [
+    0.017,
+    0.172
+   ],
+   "twirl_meas": [
+    0.0092,
+    0.106
+   ],
+   "dd": [
+    0.0088,
+    0.0813
+   ]
+  }
+ },
+ "note": "3 instances per case; full counts in data/hardware/batch3_ablation/hw_counts3.json"
+}

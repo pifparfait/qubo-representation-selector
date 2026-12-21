@@ -1,0 +1,25 @@
+qiskit_runtime_service.__init__:WARNING:2026-12-20 17:48:46,374: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService().
+saved account
+qiskit_runtime_service.backends:WARNING:2026-12-20 17:48:46,459: Loading instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-20 17:48:46,973: Using instance: open-instance, plan: open
+backend: ibm_fez
+gap_binary_s0 2q gates: 544
+gap_binary_s1 2q gates: 544
+gap_dw_s0 2q gates: 172
+gap_dw_s1 2q gates: 172
+gap_onehot_s0 2q gates: 145
+gap_onehot_s1 2q gates: 145
+gap_xy_s0 2q gates: 286
+gap_xy_s1 2q gates: 286
+tsp_binary_s0 2q gates: 207
+tsp_binary_s1 2q gates: 207
+tsp_dw_s0 2q gates: 237
+tsp_dw_s1 2q gates: 237
+tsp_onehot_s0 2q gates: 390
+tsp_onehot_s1 2q gates: 390
+tsp_perm_s0 2q gates: 1062
+tsp_perm_s1 2q gates: 1062
+tsp_xy_s0 2q gates: 448
+tsp_xy_s1 2q gates: 448
+job id: dck5mk1kg2os73els0pg
+done: 18 circuits
